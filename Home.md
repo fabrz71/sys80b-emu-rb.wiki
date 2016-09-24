@@ -1,7 +1,6 @@
-<<<<<<< HEAD
-Welcome to the sys80b-emu-rb wiki!!
+﻿<<<<<<< HEAD
+#Welcome to the sys80b-emu-rb wiki!!
 =======
-# Welcome to the sys80b-emu-rb wiki!
 
 This software is part of a project for a replacement of the control board of some pinballs of 80s, namely the _**Gottlieb**_ Pinballs based on the **System 80/B** platform.
 
